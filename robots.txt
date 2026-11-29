@@ -1,5 +1,17 @@
-# Les moteurs de recherche peuvent tout lire, sauf l'espace d'administration.
+# Les moteurs de recherche et les assistants IA peuvent tout lire, sauf l'espace d'administration.
 User-agent: *
+Disallow: /admin/
+Disallow: /envoyer-demande.php
+
+# Assistants IA (ChatGPT, Claude, Perplexity, Gemini…) explicitement bienvenus.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Disallow: /admin/
 Disallow: /envoyer-demande.php
 
