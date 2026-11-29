@@ -43,12 +43,14 @@
       "familyName": "Cortot",
       "url": "https://manoncortot.fr/",
       "image": "https://manoncortot.fr/images/moi/accueil.jpg",
-      "jobTitle": "Vidéaste, monteuse et photographe freelance",
+      "jobTitle": "Vidéaste, photographe et community manager freelance",
+      "description": "Manon Cortot est vidéaste, photographe et community manager freelance à Arles (Provence). Elle réalise des vidéos, des photos et du contenu pour les réseaux sociaux à Arles, Marseille, Aix-en-Provence, Avignon et Nîmes.",
+      "homeLocation": { "@type": "City", "name": "Arles" },
       "workLocation": { "@type": "AdministrativeArea", "name": "Provence-Alpes-Côte d'Azur" },
       "email": "mailto:contact@manoncortot.fr",
-      "knowsAbout": ["Tournage vidéo", "Montage vidéo", "Étalonnage", "Photographie", "Motion design", "Community management", "Réseaux sociaux"],
+      "knowsAbout": ["Vidéographie", "Tournage vidéo", "Photographie", "Portrait", "Shooting de marque", "Community management", "Création de contenu", "Instagram", "TikTok", "Réseaux sociaux"],
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT d'Aix-Marseille, site d'Arles (BUT MMI)" },
-      "sameAs": ["https://www.instagram.com/manon.audiovisuel/", "https://www.youtube.com/@manon.audiovisuel"]
+      "sameAs": ["https://www.instagram.com/manon.audiovisuel/", "https://www.youtube.com/@manon.audiovisuel", "https://www.linkedin.com/in/manon-cortot/"]
     },
     {
       "@type": "ProfessionalService",
@@ -63,7 +65,14 @@
         { "@type": "City", "name": "Arles" },
         { "@type": "City", "name": "Marseille" },
         { "@type": "City", "name": "Aix-en-Provence" },
-        { "@type": "City", "name": "Avignon" }
+        { "@type": "City", "name": "Avignon" },
+        { "@type": "City", "name": "Nîmes" }
+      ],
+      "sameAs": ["https://www.instagram.com/manon.audiovisuel/", "https://www.youtube.com/@manon.audiovisuel", "https://www.linkedin.com/in/manon-cortot/"],
+      "subjectOf": [
+        { "@type": "WebPage", "name": "Vidéaste à Arles", "url": "https://manoncortot.fr/videaste-arles.html" },
+        { "@type": "WebPage", "name": "Photographe à Arles", "url": "https://manoncortot.fr/photographe-arles.html" },
+        { "@type": "WebPage", "name": "Community manager à Arles", "url": "https://manoncortot.fr/community-manager-arles.html" }
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -872,6 +881,20 @@ footer{position:relative;z-index:1;padding:30px 0 40px;text-align:center;font-si
 </style>
 </head>
 <body class="charge">
+<noscript>
+  <main style="max-width:760px;margin:120px auto 40px;padding:0 16px;font:17px/1.6 sans-serif">
+    <h1>Manon Cortot · vidéaste, photographe et community manager à Arles</h1>
+    <p>Je suis Manon Cortot, vidéaste, photographe et community manager freelance basée à Arles, en Provence. Étudiante en BUT MMI à l'IUT d'Aix-Marseille (site d'Arles), je réalise des vidéos, des photos et du contenu pour les réseaux sociaux pour les marques, les associations, les artistes et les particuliers.</p>
+    <h2>Mes services</h2>
+    <ul>
+      <li><a href="videaste-arles.html">Vidéaste à Arles</a> : film de marque, événement, clip, vlog, réels et TikTok.</li>
+      <li><a href="photographe-arles.html">Photographe à Arles</a> : portraits, shooting de marque, événements.</li>
+      <li><a href="community-manager-arles.html">Community manager à Arles</a> : réels, stories, carrousels et planning Instagram et TikTok.</li>
+    </ul>
+    <p>J'interviens à Arles, Marseille, Aix-en-Provence, Avignon, Nîmes et dans toute la région Provence-Alpes-Côte d'Azur.</p>
+    <p>Devis gratuit : <a href="mailto:contact@manoncortot.fr">contact@manoncortot.fr</a> · <a href="https://www.instagram.com/manon.audiovisuel/">Instagram</a> · <a href="https://www.youtube.com/@manon.audiovisuel">YouTube</a> · <a href="https://www.linkedin.com/in/manon-cortot/">LinkedIn</a></p>
+  </main>
+</noscript>
 <div class="auras" aria-hidden="true"><div class="aura a1"></div><div class="aura a2"></div><div class="aura a3"></div></div>
 <div class="lueur" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
@@ -1051,6 +1074,7 @@ function construire(C){
   <footer class="pied">
     <div class="wrap">
       <p><b>${esc(P.prenom)} ${esc(P.nom)}</b>${P.metier?` · ${esc(P.metier)}`:""}</p>
+      <nav aria-label="Mes services à Arles"><a href="videaste-arles.html">Vidéaste à Arles</a><a href="photographe-arles.html">Photographe à Arles</a><a href="community-manager-arles.html">Community manager à Arles</a></nav>
       <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html">Confidentialité</a></nav>
       <p>© ${new Date().getFullYear()} ${esc(P.prenom)} ${esc(P.nom)}</p>
     </div>

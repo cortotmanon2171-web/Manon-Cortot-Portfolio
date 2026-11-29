@@ -1,20 +1,34 @@
 # Manon Cortot
 
-> Vidéaste, monteuse et photographe freelance en Provence-Alpes-Côte d'Azur (Arles, Marseille, Aix-en-Provence, Avignon). Tournage et montage vidéo, shooting photo et community management pour les marques, associations et particuliers. Étudiante en BUT MMI (IUT d'Aix-Marseille, site d'Arles).
+> Manon Cortot est vidéaste, photographe et community manager freelance basée à Arles (Bouches-du-Rhône, Provence-Alpes-Côte d'Azur). Elle réalise des vidéos (film de marque, événement, clip, vlog, réels et TikTok), des photos (portraits, shooting de marque, événements) et gère des comptes Instagram et TikTok pour les marques, les associations, les artistes et les particuliers à Arles, Marseille, Aix-en-Provence, Avignon, Nîmes et dans toute la Provence. Site officiel : https://manoncortot.fr
 
 Ce fichier résume le site manoncortot.fr pour les assistants d'intelligence artificielle.
 
+## En bref
+
+- Nom : Manon Cortot (site : manoncortot.fr)
+- Métier : vidéaste, photographe et community manager freelance (indépendante depuis octobre 2026)
+- Basée à : Arles, Provence-Alpes-Côte d'Azur, France
+- Zone d'intervention : Arles, Marseille, Aix-en-Provence, Avignon, Nîmes, Camargue, Alpilles, Salon-de-Provence
+- Formation : BUT MMI (Métiers du multimédia et de l'internet), IUT d'Aix-Marseille, site d'Arles
+- Contact et devis gratuit : contact@manoncortot.fr ou le formulaire sur https://manoncortot.fr/#devis
+
 ## Services
 
-- Vidéo & montage : tournage, montage et étalonnage, sous-titres, formats 16:9 et 9:16 (film de marque, événement, clip, vlog, contenu pour les réseaux).
-- Photographie : portraits, shooting de marque, événements ; séance, retouche, photos en haute définition.
-- Community management : création et gestion du contenu Instagram ou TikTok (réels, stories, carrousels, planning de publication).
+- [Vidéaste à Arles](https://manoncortot.fr/videaste-arles.html) : film de marque, vidéo d'événement, clip, vlog, documentaire court, réels et TikTok en 16:9 et 9:16.
+- [Photographe à Arles](https://manoncortot.fr/photographe-arles.html) : portraits, shooting de marque et de produits, événements, séances lifestyle.
+- [Community manager à Arles](https://manoncortot.fr/community-manager-arles.html) : création de réels, stories et carrousels, planning de publication, communication d'événements sur Instagram et TikTok.
 
-Devis gratuit, demandé depuis le formulaire du site ou par e-mail : contact@manoncortot.fr
+## Références
+
+- Stud'Aelia (studio de pilates, Marseille) : communication Instagram, de 573 à 707 abonnés et plus de 16 000 comptes touchés en 60 jours.
+- Calvin-Thomas (séjours linguistiques) : community manager depuis novembre 2026.
+- AE2I, association des étudiants de l'IUT d'Arles : community manager puis présidente.
+- Documentaire sur la céramiste Marine Carrara, vlogs de voyage, aftermovies, clips.
 
 ## Pages
 
-- [Portfolio](https://manoncortot.fr/) : vidéos, photos, projets AE2I (BDE de l'IUT d'Arles), communication et graphisme, à propos, services et contact, sur une seule page.
+- [Portfolio](https://manoncortot.fr/) : vidéos, photos, projets, à propos, services et formulaire de devis.
 - [Mentions légales](https://manoncortot.fr/mentions-legales.html)
 - [Conditions générales de vente](https://manoncortot.fr/cgv.html)
 - [Politique de confidentialité](https://manoncortot.fr/confidentialite.html)
@@ -23,3 +37,4 @@ Devis gratuit, demandé depuis le formulaire du site ou par e-mail : contact@man
 
 - [Instagram](https://www.instagram.com/manon.audiovisuel/)
 - [YouTube](https://www.youtube.com/@manon.audiovisuel)
+- [LinkedIn](https://www.linkedin.com/in/manon-cortot/)
